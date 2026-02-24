@@ -1,0 +1,14 @@
+# 1. Firebase (SDK oficial)
+npx expo install firebase
+
+# 2. Dibujo (React Native Skia - Es la más performante para garabatos)
+npx expo install @shopify/react-native-skia
+
+# 3. Animaciones (Reanimated es el estándar de la industria)
+npx expo install react-native-reanimated react-native-gesture-handler
+
+# 4. Notificaciones Push
+npx expo install expo-notifications expo-device
+
+# 5. UI (Bottom Sheet para las herramientas de dibujo)
+npm install @gorhom/bottom-sheet@^4
